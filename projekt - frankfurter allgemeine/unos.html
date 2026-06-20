@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <title>Frankfurter Allegmeine</title>
+        <link rel="stylesheet" type="text/css" href="indeks.css">
+        <meta charset="UTF-8">
+        <meta name="author" content="Ozana Tomljanović">
+    </head>
+    
+    <body>
+        <div id="headerAndSections">
+            <header>
+                <nav id="navBar">
+                    <a href="indeks.php"><h3>HOME</h3></a>
+                    <a href="kategorija.php?id=politik"><h3>POLITIK</h3></a>
+                    <a href="kategorija.php?id=sport"><h3>SPORT</h3></a>
+                    <a href="login.php"><h3>ADMINISTRACIJA</h3></a>
+                    <h3 class="currentTab">FORMA</h3>
+                </nav>
+
+                <hr>
+                <div class="logo"><img src="slike/FrankfurterAllgemeineLogo.png" alt="Frankfurter Allgemeine"></div>
+                <hr>
+            </header>
+
+            <section class="unos">
+                <form name="forma" method="POST" action="skripta.php" enctype="multipart/form-data">
+                    <label>Article title:</label>
+                    <br>
+                    <input type="text" name="title" class="input">
+
+                    <br>
+                    <label>Article descirption:</label>
+                    <br>
+                    <textarea name="description" rows="5" cols="50" class="input"></textarea>
+
+                    <br>
+                    <label>Article text:</label>
+                    <br>
+                    <textarea name="text" rows="10" cols="50" class="input"></textarea>
+
+                    <br>
+                    <label>Article image:</label>
+                    <br>
+                    <input type="file" name="image">
+
+                    <br>
+                    <label>Article category:</label>
+                    <br>
+                    <select name="category" class="input">
+                        <option value="politik">POLITIK</option>
+                        <option value="sport">SPORT</option>
+                    </select>
+
+                    <br>
+                    <label>Show article on home page:</label>
+                    <input type="checkbox" name="isArticleShown" value="showArticle">
+
+                    <br>
+                    <input type="submit" value="Submit">
+                </form>
+            </section>
+        </div>
+
+        <footer>
+            <img src="slike/FrankfurterAllgemeineLogo.png" alt="Frankfurter Allgemeine">
+            <p>Ozana Tomljanović</p>
+            <p>otomljano@tvz.hr</p>
+            <p>2026.</p>
+        </footer>
+    </body>
+</html>

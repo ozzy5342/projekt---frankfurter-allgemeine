@@ -1,0 +1,150 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+    margin: 0;
+    background-color: lightgray;
+}
+
+#headerAndSections{
+    margin-left: 10%;
+    margin-right: 10%;
+    background-color: white;
+    overflow: hidden;
+}
+
+header{
+    margin: 10px;
+    margin-bottom: 50px;
+}
+
+#navBar{
+    display: flex;
+    justify-content: space-between;
+}
+
+#navBar h3{
+    margin: 5px;
+}
+
+.currentTab{
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+}
+
+a:link, a:visited{
+    color: black;
+    text-decoration: none;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+}
+
+header img{
+    width: 400px;
+}
+
+section{
+    display: inline-flex;
+    margin-bottom: 50px;
+    width: 100%;
+}
+
+section hr{
+    margin-top: 0px;
+    border: 3px solid black;
+}
+
+.aside{
+    float: left;
+    margin-left: 2%;
+    margin-right: 2%;
+    width: 10%;
+}
+
+.container{
+    display: inline-flex;
+    width: 100%;
+}
+
+article{
+    width: 30%;
+    margin-left: 2%;
+    margin-right: 2%;
+}
+
+article img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+article h4, .star{
+    color: grey;
+}
+
+article h4, h3, p, .star{
+    margin: 5px;
+}
+
+.star{
+    font-size: smaller;
+}
+
+footer{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #e3e3e3;
+}
+
+footer img{
+    width: 300px;
+}
+
+footer p{
+    margin: 5px;
+}
+
+.unos{
+    display: flex;
+    justify-content: center;
+}
+
+.input{
+    width: 100%;
+}
+
+.editUnos{
+    display: block;
+    width: 100%;
+}
+
+.editUnos hr{
+    border: 1px solid grey;
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.editForma{
+    margin-left: 10%;
+    margin-right: 10%;
+    width: 80%;
+}
+
+.editForma img{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    width: 50%;
+}
+
+.registrationForma{
+    width: 30%;
+}
